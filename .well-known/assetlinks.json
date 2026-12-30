@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.serquix.twa",
+        "sha256_cert_fingerprints": ["F8:79:FB:52:E6:AB:90:C4:63:A1:D2:54:55:4C:2D:40:00:1F:46:D1:38:F0:32:ED:FE:8D:01:BC:73:33:10:DC"]
+      }
+    }]
